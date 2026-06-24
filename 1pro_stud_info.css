@@ -1,0 +1,77 @@
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+body {
+    /* font-family: Arial, sans-serif; */
+    background-color: #f7f1f1;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.info {
+    width: 400px;
+    margin: 95px auto;
+    background: #e7dede;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px gray;
+}    
+
+label {
+    /* display: pink; */
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+input[type="text"],
+input[type="varchar"],
+input[type="email"],
+input[type="tel"] {
+    width: 90%;
+    padding: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+    font:icon
+}
+
+.gender {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #4b9df5;
+    color: white;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    cursor: pointer;    /* super */
+}
+
+input[type="name"]:hover {
+    background-color: #eff2f6;
+}
+input[type="varchar"]:hover {
+    background-color: #eff2f6;
+}
+input[type="text"]:hover {
+    background-color: #eff2f6;
+}
+input[type="email"]:hover {
+    background-color: #eff2f6;
+}
+input[type="tel"]:hover {
+    background-color: #eff2f6;
+}
+
+input[type="submit"]:hover {
+    background-color: #007bff;
+}
